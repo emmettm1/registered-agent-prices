@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Registered agent prices and LLC state fees (US), with a dated change log"
+type: dataset
+authors:
+  - name: "RegisteredAgentCost.com"
+    website: "https://registeredagentcost.com/"
+date-released: "2026-12-12"
+url: "https://registeredagentcost.com/registered-agent-price-tracker/"
+repository-code: "https://github.com/emmettm1/registered-agent-prices"
+license: CC-BY-4.0
+keywords:
+  - registered agent
+  - LLC
+  - state filing fees
+  - annual report fees
+  - pricing data
