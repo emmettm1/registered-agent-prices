@@ -59,4 +59,6 @@ Corrections: open an issue in this repository.
 
 - Web view: https://emmettm1.github.io/registered-agent-prices/
 - Hugging Face: https://huggingface.co/datasets/RegisteredAgentCost/registered-agent-prices
+- Kaggle: https://www.kaggle.com/datasets/registeredagentcost/us-registered-agent-prices-and-llc-state-fees-2026
+- Zenodo (archived, citable): https://doi.org/10.5281/zenodo.25199350
 
