@@ -1,0 +1,39 @@
+{
+  "title": "Registered agent prices and LLC state fees (US), with a dated change log",
+  "upload_type": "dataset",
+  "description": "<p>Open data on what an LLC pays for a registered agent in the United States: national provider prices (year 1, renewal, 3-year total) for Northwest Registered Agent, Harbor Compliance, Bizee, ZenBusiness, LegalZoom and Registered Agents Inc; the LLC filing fee and recurring state fee for all 50 states, Washington DC and Puerto Rico; and a dated log of price and fee changes. Provider prices checked December 5, 2026.</p><p>Maintained by RegisteredAgentCost.com. Live version: <a href=\"https://registeredagentcost.com/registered-agent-price-tracker/\">Registered Agent Price Tracker</a>. Disclosure: RegisteredAgentCost.com earns affiliate commissions from some providers; prices are listed the same way whether or not a commission is earned.</p>",
+  "creators": [
+    {
+      "name": "RegisteredAgentCost.com"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "registered agent",
+    "LLC",
+    "state filing fees",
+    "annual report fees",
+    "pricing data",
+    "small business",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://registeredagentcost.com/registered-agent-price-tracker/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://emmettm1.github.io/registered-agent-prices/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/RegisteredAgentCost/registered-agent-prices",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ],
+  "language": "eng"
+}
