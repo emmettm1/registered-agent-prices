@@ -1,0 +1,193 @@
+{
+  "name": "registered-agent-prices",
+  "title": "Registered agent prices and LLC state fees (US), with a dated change log",
+  "description": "Open data on what an LLC pays for a registered agent in the United States: national provider prices (year 1, renewal, 3-year total), every state's LLC filing fee and recurring state fee, and a dated log of price and fee changes. Maintained by RegisteredAgentCost.com.",
+  "homepage": "https://registeredagentcost.com/registered-agent-price-tracker/",
+  "version": "2026.12",
+  "created": "2026-12-12T00:00:00Z",
+  "keywords": [
+    "registered agent",
+    "LLC",
+    "state filing fees",
+    "annual report fees",
+    "pricing data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "RegisteredAgentCost.com",
+      "path": "https://registeredagentcost.com/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Registered Agent Price Tracker",
+      "path": "https://registeredagentcost.com/registered-agent-price-tracker/"
+    },
+    {
+      "title": "Zenodo record (DOI 10.5281/zenodo.25199350)",
+      "path": "https://doi.org/10.5281/zenodo.25199350"
+    }
+  ],
+  "resources": [
+    {
+      "name": "providers",
+      "path": "providers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Providers",
+      "description": "National registered agent providers: year 1 price and its condition, renewal, 3-year total, multi-state note, last verified date.",
+      "schema": {
+        "fields": [
+          {
+            "name": "provider",
+            "type": "string"
+          },
+          {
+            "name": "year_1_price_usd",
+            "type": "integer"
+          },
+          {
+            "name": "year_1_condition",
+            "type": "string"
+          },
+          {
+            "name": "renewal_price_usd_per_year",
+            "type": "integer"
+          },
+          {
+            "name": "three_year_total_usd",
+            "type": "integer"
+          },
+          {
+            "name": "three_year_total_note",
+            "type": "string"
+          },
+          {
+            "name": "multi_state_note",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "provider_site",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "state-fees",
+      "path": "state_fees.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "State fees",
+      "description": "All 50 states, Washington DC and Puerto Rico: LLC filing fee, recurring state fee and frequency, year 1 total with a $125 registered agent, last verified date, source page.",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "abbreviation",
+            "type": "string"
+          },
+          {
+            "name": "llc_filing_fee_usd",
+            "type": "integer"
+          },
+          {
+            "name": "recurring_state_fee_usd",
+            "type": "number"
+          },
+          {
+            "name": "recurring_fee_note",
+            "type": "string"
+          },
+          {
+            "name": "recurring_fee_frequency",
+            "type": "string"
+          },
+          {
+            "name": "year_1_total_with_northwest_usd",
+            "type": "integer"
+          },
+          {
+            "name": "fees_last_verified",
+            "type": "date"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "price-changes",
+      "path": "price_changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "title": "Price changes",
+      "description": "Dated log, newest first, of provider price changes and state fee, tax and federal rule changes that affect what an LLC pays.",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "date_note",
+            "type": "string"
+          },
+          {
+            "name": "subject",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "type": "string"
+          },
+          {
+            "name": "old_value",
+            "type": "string"
+          },
+          {
+            "name": "new_value",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    }
+  ]
+}
